@@ -1,0 +1,1 @@
+Now I would like to add a Shop "$" that can be visited, the vendor will buy Grain and Animal Byproduct in exchange for Tokens. Grain sells for 1 Credit Animal Byproduct sells for 2 credits Add Tokens to HUD and Player Inventory. Tokens do not take up inventory space.
